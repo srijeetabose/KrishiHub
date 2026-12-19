@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Uploaded runtime/test files
+apps/api/uploads/
+apps/api/src/uploads/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Docker volumes
+mqtt-data/
+
+# Android build
+apps/mobile/android/app/build/
+apps/mobile/android/.gradle/
+
+# iOS
+apps/mobile/ios/Pods/
+apps/mobile/ios/build/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+apps/api/.env
+apps/web/.env
+apps/web/.env.local
+services/ai-engine/.env
+services/crop-residue/.env
+
+# WhatsApp Web.js session data (important - don't commit!)
+.wwebjs_auth/
+.wwebjs_cache/
+apps/api/.wwebjs_auth/
+apps/api/.wwebjs_cache/
+
+# Misc
+*.tgz
+*.bak
+.cache/
+
+# Academic project reports, presentations & generated diagrams (keep local only)
+*.docx
+*.pptx
+*.pdf
+presentation/
+docs/KrishiHub_Final_Project_Report*
+docs/KrishiHub_Project_Report.md
+docs/KrishiHub_Presentation_Speaker_Notes.md
+docs/KrishiHub_Literature_Review_Chapter.md
+docs/*report*.py
+docs/build_report_helpers.py
+docs/report_assets/
