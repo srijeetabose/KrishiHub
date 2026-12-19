@@ -20,9 +20,10 @@ scikit-learn>=1.3.0
 xgboost>=2.0.0
 joblib>=1.3.0
 
-# ─── ML — deep learning (optional, falls back gracefully) ─────────
+# ─── ML — deep learning / solver (optional, falls back gracefully) ─
 torch>=2.0.0
 torchvision>=0.15.0
+# ortools>=9.8.0        # optional: CP-SAT exact solver (falls back to greedy 2-opt)
 
 # ─── Explainability ───────────────────────────────────────────────
 shap>=0.44.0

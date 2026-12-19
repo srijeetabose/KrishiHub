@@ -130,7 +130,7 @@ export default function P2PImplementPage() {
           rating: 4.7,
           reviews_count: 11,
           description: 'Grain and straw separator with blower. 99% grain purity guarantee.',
-          image: '/assets/untitled folder/StockCake-Tractor_on_field_1765214431.jpg',
+          image: '/assets/untitled folder/StockCake-Tractor_on_field_1765214418.jpg',
         },
       ]);
     } finally {

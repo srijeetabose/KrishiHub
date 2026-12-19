@@ -181,7 +181,7 @@ const P2P_IMPLEMENTS = [
     rating: 4.7,
     reviews_count: 11,
     description: 'Separates grain and straw cleanly with 99% grain purity. Operator included.',
-    image: '/assets/untitled folder/StockCake-Tractor_on_field_1765214431.jpg',
+    image: '/assets/untitled folder/StockCake-Tractor_on_field_1765214418.jpg',
   },
   {
     id: 'P2P-004',

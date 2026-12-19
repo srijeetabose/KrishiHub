@@ -78,7 +78,7 @@ export default function FieldScanPage() {
       coverage: 75,
       moisture: 13,
       crop: 'Paddy / Rice',
-      img: '/assets/untitled folder/StockCake-Tractor_on_field_1765214431.jpg',
+      img: '/assets/untitled folder/StockCake-Tractor_on_field_1765214418.jpg',
       machine: 'Baler – Nadia',
       machine_type: 'baler',
       machine_id: 'BL-WB-001',
